@@ -1,0 +1,26 @@
+# 📌 Site CI
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+      # 💡 静的ファイルの存在とJS構文を確認する
+      - name: Check site files
+        run: |
+          test -f index.html
+          test -f playground.html
+          for f in *.js; do node --check "$f"; done
