@@ -24,3 +24,4 @@ jobs:
           test -f index.html
           test -f playground.html
           for f in *.js; do node --check "$f"; done
+          python3 -m unittest discover -s test
