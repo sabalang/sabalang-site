@@ -10,6 +10,7 @@ record what changed on the site for each core version.
 ### Changed
 
 - Follow core v0.37.1 in the version display and install command.
+- Switch the install command to the PyPI form now that 0.37.1 is published.
 - Add Open Graph / Twitter card images.
 - Document how to run tests and where to report issues.
 
