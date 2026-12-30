@@ -12,3 +12,21 @@ Local preview:
 ```bash
 python3 -m http.server 8000 --directory .
 ```
+
+## Development
+
+Run the tests before opening a pull request:
+
+```bash
+for f in *.js; do node --check "$f"; done
+python3 -m unittest discover -s test
+```
+
+The language documentation in the
+[core repository](https://github.com/sabalang/sabalang) is the source
+of truth; this site only summarizes it and links back. Version numbers
+shown on the site follow the core release.
+
+Report site bugs and wording problems in this repository's issues.
+Language bugs and feature requests belong in the
+[core repository](https://github.com/sabalang/sabalang/issues).

@@ -10,7 +10,9 @@
 <meta property="og:title" content="SabaLang 公式サイト | Discordbot専用言語">
 <meta property="og:description" content="安全機構の上で動く初心者向けDiscordbot専用言語。英語構文・日本語エラー、接続なしで確認できる検査・dry-run・テスト付き。">
 <meta property="og:url" content="https://sabalang.vercel.app/">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://sabalang.vercel.app/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://sabalang.vercel.app/og-image.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%90%9F%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
 <script>try{var t=localStorage.getItem('sabalang-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
@@ -51,7 +53,7 @@
 <main id="top">
   <section class="hero">
     <svg class="hero-saba" aria-hidden="true"><use href="#saba"/></svg>
-    <p class="eyebrow">鯖（サーバー）で泳ぐDiscordbot専用言語 ・ v0.37.0 ・ MIT License</p>
+    <p class="eyebrow">鯖（サーバー）で泳ぐDiscordbot専用言語 ・ v0.37.1 ・ MIT License</p>
     <h1>安全機構の上で、<br>Discordbotを書く。</h1>
     <p class="lead">SabaLangは、汎用プログラミング言語ではなく、Discordbotを書くためだけの初心者向け言語です。構文は英語、エラーは行番号付きの日本語。トークンは環境変数だけ、メンションは既定で無効、危険な操作は明示宣言が必要です。任意のコード実行や無制限のファイル・ネットワーク操作はできません。</p>
     <div class="hero-actions">
@@ -116,7 +118,7 @@ python3 --version</code></pre></div>
       <li>
         <h3>2. 1コマンドで導入する</h3>
         <p>おすすめは <code>pipx</code> です。<code>uv</code> でも同じ形で入れられます。</p>
-        <div class="code-block"><button class="copy" data-copy="code-install" type="button">コピー</button><pre id="code-install"><code>pipx install "sabalang[discord] @ git+https://github.com/sabalang/sabalang.git@v0.37.0"
+        <div class="code-block"><button class="copy" data-copy="code-install" type="button">コピー</button><pre id="code-install"><code>pipx install "sabalang[discord] @ git+https://github.com/sabalang/sabalang.git@v0.37.1"
 saba --version</code></pre></div>
         <p class="note"><code>pip</code> が使えない場合は <code>python -m pip</code>（Windowsは <code>py -m pip</code>）。<code>externally-managed-environment</code> と出たら、OS全体へ無理に入れず pipx / uv tool / 仮想環境を使ってください。</p>
       </li>
@@ -334,7 +336,7 @@ saba test examples</code></pre></div>
 </main>
 
 <footer>
-  <p><svg class="foot-fish"><use href="#saba"/></svg> SabaLang v0.37.0 — 安全機構の上で動く初心者向けDiscordbot専用言語</p>
+  <p><svg class="foot-fish"><use href="#saba"/></svg> SabaLang v0.37.1 — 安全機構の上で動く初心者向けDiscordbot専用言語</p>
   <p><a href="https://github.com/sabalang/sabalang">github.com/sabalang/sabalang</a></p>
 </footer>
 <script src="main.js"></script>
