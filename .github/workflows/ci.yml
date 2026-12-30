@@ -27,5 +27,7 @@ jobs:
           test -f og-image.png
           test -f README.md
           test -f README.ja.md
+          test -f robots.txt
+          test -f sitemap.xml
           for f in *.js; do node --check "$f"; done
           python3 -m unittest discover -s test

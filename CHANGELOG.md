@@ -9,6 +9,10 @@ record what changed on the site for each core version.
 
 ### Added
 
+- `robots.txt` and `sitemap.xml` (top page and playground), checked in CI.
+
+### Added
+
 - CI now also checks `style.css`, `og-image.png`, and both READMEs;
   Dependabot is grouped and capped like the other organization
   repositories, and Python bytecode is git-ignored.
