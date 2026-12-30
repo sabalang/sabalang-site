@@ -217,8 +217,9 @@ on message {
     <h2>エディタ支援（VS Code）</h2>
     <p>VS Code拡張を用意しています。シンタックスハイライト、スニペット、補完、ホバー、診断、フォーマッタ、ドキュメントシンボルが使えます。補完・診断・整形は本体の言語サーバー（<code>saba lsp</code>）を使い、Discordへは接続しません。トークンなどの秘密値は読みも表示もしません。</p>
     <p>現時点ではマーケットプレイスへ公開していないため、リポジトリからVSIXを作って導入します。先にSabaLang本体を導入し、<code>saba --version</code> が実行できる状態にしてください。</p>
-    <pre class="wrap"><code>python3 scripts/package_vscode.py
-code --install-extension dist/sabalang-vscode-0.2.0.vsix</code></pre>
+    <pre class="wrap"><code>git clone https://github.com/sabalang/vscode-sabalang.git
+cd vscode-sabalang &amp;&amp; python3 scripts/package_vscode.py
+code --install-extension dist/sabalang-vscode-0.3.0.vsix</code></pre>
     <p>詳しくは <a href="https://github.com/sabalang/vscode-sabalang">VS Code拡張のREADME</a> を見てください。名前を調べたいときは <code>saba reference reply</code> のようにCLIでも検索できます。</p>
   </section>
 
