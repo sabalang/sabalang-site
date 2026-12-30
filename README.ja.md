@@ -4,10 +4,9 @@
 
 SabaLangの公式サイトです。静的HTML/CSS/JSのみで、ビルドは不要です。
 
-- 置き場所: sabalang専用リポジトリ。ドキュメント
-  （README・GETTING_STARTED・サンプル索引・IR.md）と同じ
-  リポジトリで版をそろえやすく、別リポジトリを増やさないため
-- 公開: Vercelプロジェクト `sabalang`（Root Directory: `site`）
+- 置き場所: 専用リポジトリ `sabalang/sabalang-site`。言語本体と
+  ドキュメントの正本は `sabalang/sabalang` で、サイトは入口と要約
+- 公開: Vercelプロジェクト `sabalang`（Root Directory: リポジトリ直下）
 - デザイン: 鯖モチーフ（深海の青緑＋銀）。ライトテーマ「浅瀬」へ切替可能
 - 公開URL: https://sabalang.vercel.app
 - プレイグラウンド: `playground.html` / `playground.js`。
@@ -24,3 +23,18 @@ SabaLangの公式サイトです。静的HTML/CSS/JSのみで、ビルドは不�
 ```bash
 python3 -m http.server 8000 --directory .
 ```
+
+## 開発と報告先
+
+変更前にテストを実行してください。
+
+```bash
+for f in *.js; do node --check "$f"; done
+python3 -m unittest discover -s test
+```
+
+サイトに表示するバージョンは本体リリースに追随します。
+サイトの不具合・表記の問題はこのリポジトリのイシューへ、
+言語本体の不具合・要望は
+[本体リポジトリ](https://github.com/sabalang/sabalang/issues) へ
+お願いします。
