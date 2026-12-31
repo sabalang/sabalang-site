@@ -59,7 +59,7 @@
     <div class="hero-actions">
       <a class="button primary" href="#start">最初の1体を作る</a>
       <a class="button" href="playground.html">ブラウザで試す</a>
-      <a class="button" href="https://github.com/sabalang/sabalang/blob/main/README.ja.md">日本語マニュアル</a>
+      <a class="button" href="https://github.com/sabalang/sabalang/blob/main/README.md">日本語マニュアル</a>
       <a class="button" href="https://github.com/sabalang/sabalang/releases">リリース</a>
     </div>
     <ul class="fact-list" aria-label="基本情報">
@@ -154,12 +154,12 @@ saba run bot.saba</code></pre></div>
         <p class="note">テスト用サーバーで <code>/ping</code> に <code>pong</code> と返れば成功です。コマンドが表示されるまで少し時間がかかる場合があります。</p>
       </li>
     </ol>
-    <p>詳しい最短手順は <a href="https://github.com/sabalang/sabalang/blob/main/GETTING_STARTED.ja.md">GETTING_STARTED.ja.md</a> にあります。</p>
+    <p>詳しい最短手順は <a href="https://github.com/sabalang/sabalang/blob/main/GETTING_STARTED.md">GETTING_STARTED.md</a> にあります。</p>
   </section>
 
   <section id="syntax" class="section">
     <h2>構文の見取り図</h2>
-    <p>書くのは「Botの宣言」「起きたことへの反応」「コマンド」の3つが中心です。<code>async</code>/<code>await</code>、Gateway、再接続、レート制限は言語の内側で処理するので、書く側は意識しません。詳しい文法は日本語マニュアルの<a href="https://github.com/sabalang/sabalang/blob/main/README.ja.md#%E6%A7%8B%E6%96%87">「構文」節</a>が正本です。</p>
+    <p>書くのは「Botの宣言」「起きたことへの反応」「コマンド」の3つが中心です。<code>async</code>/<code>await</code>、Gateway、再接続、レート制限は言語の内側で処理するので、書く側は意識しません。詳しい文法は日本語マニュアルの<a href="https://github.com/sabalang/sabalang/blob/main/README.md#%E6%A7%8B%E6%96%87">「構文」節</a>が正本です。</p>
     <div class="table-wrap"><table class="table-syntax">
       <thead><tr><th>書くもの</th><th>形</th><th>できること</th></tr></thead>
       <tbody>
@@ -221,7 +221,7 @@ on message {
     <p>現時点ではマーケットプレイスへ公開していないため、リポジトリからVSIXを作って導入します。先にSabaLang本体を導入し、<code>saba --version</code> が実行できる状態にしてください。</p>
     <pre class="wrap"><code>git clone https://github.com/sabalang/vscode-sabalang.git
 cd vscode-sabalang &amp;&amp; python3 scripts/package_vscode.py
-code --install-extension dist/sabalang-vscode-0.3.0.vsix</code></pre>
+code --install-extension dist/sabalang-vscode-0.3.1.vsix</code></pre>
     <p>詳しくは <a href="https://github.com/sabalang/vscode-sabalang">VS Code拡張のREADME</a> を見てください。名前を調べたいときは <code>saba reference reply</code> のようにCLIでも検索できます。</p>
   </section>
 
@@ -236,7 +236,7 @@ code --install-extension dist/sabalang-vscode-0.3.0.vsix</code></pre>
       <article class="card"><h3>ファイルはBotフォルダ内だけ</h3><p>添付ファイルはBotフォルダ内の相対パスだけを扱い、URL・絶対パス・<code>..</code>・実行形式の拡張子を弾きます。受け取ったファイルを実行することはありません。</p></article>
       <article class="card"><h3>上限のある実行</h3><p>繰り返しや一括削除、履歴取得などには上限があり、暴走しにくい形です。接続なしの検査・dry-run・テストで、実サーバーへ入れる前に確かめられます。</p></article>
     </div>
-    <p>詳しくは日本語マニュアルの<a href="https://github.com/sabalang/sabalang/blob/main/README.ja.md#%E5%AE%89%E5%85%A8%E5%81%B4%E3%81%AE%E6%97%A2%E5%AE%9A%E5%80%A4">「安全側の既定値」節</a>を見てください。</p>
+    <p>詳しくは日本語マニュアルの<a href="https://github.com/sabalang/sabalang/blob/main/README.md#%E5%AE%89%E5%85%A8%E5%81%B4%E3%81%AE%E6%97%A2%E5%AE%9A%E5%80%A4">「安全側の既定値」節</a>を見てください。</p>
   </section>
 
   <section id="samples" class="section">
@@ -275,7 +275,7 @@ saba test examples</code></pre></div>
         <tr><td>Rust</td><td>対応</td><td>対応</td><td>dry-run単体は外部クレートなし、実接続はCargo.lockで依存固定</td></tr>
       </tbody>
     </table></div>
-    <p>言語としての対応範囲は、対応範囲表140件のうち意図的に対応しない7件を除く133件が対応済みです。任意ファイル読み書き、非同期の直接記述、クラス、URL再生、Go Live（画面共有）は意図的に対象外です。詳しくは日本語マニュアルの<a href="https://github.com/sabalang/sabalang/blob/main/README.ja.md#%E6%9C%AA%E5%AE%9F%E8%A3%85%E7%AF%84%E5%9B%B2">「未実装範囲」節</a>を見てください。</p>
+    <p>言語としての対応範囲は、対応範囲表140件のうち意図的に対応しない7件を除く133件が対応済みです。任意ファイル読み書き、非同期の直接記述、クラス、URL再生、Go Live（画面共有）は意図的に対象外です。詳しくは日本語マニュアルの<a href="https://github.com/sabalang/sabalang/blob/main/README.md#%E6%9C%AA%E5%AE%9F%E8%A3%85%E7%AF%84%E5%9B%B2">「未実装範囲」節</a>を見てください。</p>
    
     <p class="note">全言語で実Discord接続に対応しました。Go / C# / JavaはDiscordライブラリへ依存せず標準ライブラリだけで接続し、Rust実接続は最小依存をCargo.lockで固定してCIで監査します。トークンはどの言語でもランタイムだけが環境変数 DISCORD_TOKEN から読み、プログラムからは見えません。env・http・leave_guild・Discord操作文・session・招待追跡・添付・send戻り値もIR版5のホスト境界で全言語共通になりました。安全機構の宣言はIRへ保持され、黙って落ちません。仕様は <a href="https://github.com/sabalang/sabalang/blob/main/IR.md">IR.md</a> にあります。</p>
   </section>
@@ -309,27 +309,27 @@ saba test examples</code></pre></div>
       <article class="card"><h3>返信できない・権限不足</h3><p>Botのロールとチャンネルの権限上書きを確認してください。「Administrator」で済ませないでください。</p></article>
       <article class="card"><h3>まず診断する</h3><p><code>saba check bot.saba</code>、<code>saba test .</code>、<code>saba doctor bot.saba</code> の順で確認すると切り分けが早いです。</p></article>
     </div>
-    <p>詳しくは <a href="https://github.com/sabalang/sabalang/blob/main/TROUBLESHOOTING.ja.md">つまずき対処</a> を見てください。</p>
+    <p>詳しくは <a href="https://github.com/sabalang/sabalang/blob/main/TROUBLESHOOTING.md">つまずき対処</a> を見てください。</p>
   </section>
 
   <section class="section links">
     <h2>リンクとライセンス</h2>
     <ul class="link-list">
       <li><a href="https://github.com/sabalang/sabalang">GitHubリポジトリ</a></li>
-      <li><a href="https://github.com/sabalang/sabalang/blob/main/README.ja.md">日本語マニュアル（正本）</a></li>
-      <li><a href="https://github.com/sabalang/sabalang/blob/main/GETTING_STARTED.ja.md">はじめに（最短手順）</a></li>
+      <li><a href="https://github.com/sabalang/sabalang/blob/main/README.md">日本語マニュアル（正本）</a></li>
+      <li><a href="https://github.com/sabalang/sabalang/blob/main/GETTING_STARTED.md">はじめに（最短手順）</a></li>
       <li><a href="https://github.com/sabalang/sabalang/blob/main/examples/README.md">サンプル索引</a></li>
       <li><a href="https://github.com/sabalang/sabalang/blob/main/IR.md">中間表現（IR）と各言語の実行系</a></li>
       <li><a href="https://github.com/sabalang/sabalang/releases">リリース</a></li>
       <li><a href="https://github.com/sabalang/sabalang/blob/main/CHANGELOG.md">更新履歴（CHANGELOG）</a></li>
-      <li><a href="https://github.com/sabalang/sabalang/blob/main/README.md">English README</a></li>
+      <li><a href="https://github.com/sabalang/sabalang/blob/main/README.en.md">English README</a></li>
       <li><a href="https://github.com/sabalang/sabalang/blob/main/GETTING_STARTED.md">Getting Started (English)</a></li>
       <li><a href="https://github.com/sabalang/sabalang/issues">イシュー（不具合・要望）</a></li>
       <li><a href="playground.html">プレイグラウンド（ブラウザで試す）</a></li>
       <li><a href="https://github.com/sabalang/vscode-sabalang">VS Code拡張</a></li>
       <li><a href="https://github.com/sabalang/sabalang/blob/main/SUPPORT.md">サポート</a></li>
       <li><a href="https://github.com/sabalang/sabalang/blob/main/SECURITY.md">セキュリティポリシー</a></li>
-      <li><a href="https://github.com/sabalang/sabalang/blob/main/CONTRIBUTING.ja.md">貢献の手引き</a></li>
+      <li><a href="https://github.com/sabalang/sabalang/blob/main/CONTRIBUTING.md">貢献の手引き</a></li>
     </ul>
     <p>SabaLangは <a href="https://github.com/sabalang/sabalang/blob/main/LICENSE">MIT License</a> です。Copyright (c) 2026 i-mabu。</p>
   </section>

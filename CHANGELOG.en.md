@@ -1,0 +1,16 @@
+# 📝 Changelog
+
+[日本語](CHANGELOG.md) | [English](CHANGELOG.en.md)
+
+The Japanese [CHANGELOG.md](CHANGELOG.md) is canonical for the
+SabaLang site; this file is a summary. The format follows
+Keep a Changelog and Semantic Versioning.
+
+## [Unreleased]
+
+- Added explanatory illustrations and flow diagrams to the docs, CONTRIBUTING, SECURITY, and related pages.
+- Japanese-canonical documentation (README, CONTRIBUTING, SECURITY,
+  CHANGELOG, release draft), with English versions in `.en.md` files.
+- CI/workflow updates (Node.js 24, Python 3.13 where applicable),
+  relative-link checking, and release-preparation notes.
+- See the Japanese changelog for the full list.
