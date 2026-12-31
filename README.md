@@ -4,6 +4,8 @@
 
 # 📌 SabaLang公式サイト
 
+![SabaLang の流れ図：書く、確かめる、変換する、動かす](assets/sabalang-flow.jpg)
+
 SabaLangの公式サイトです。静的HTML/CSS/JSのみで、ビルドは不要です。
 
 - 置き場所: 専用リポジトリ `sabalang/sabalang-site`。言語本体と

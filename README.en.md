@@ -2,6 +2,8 @@
 
 # 🐟 SabaLang official site
 
+![SabaLang illustration: mackerel with a speech bubble, audio waveform, and shield](assets/sabalang-docs.jpg)
+
 [日本語](README.md) | [English](README.en.md)
 
 The official site and playground for [SabaLang](https://github.com/sabalang/sabalang), published at https://sabalang.vercel.app.
