@@ -5,6 +5,11 @@ on:
   push:
     branches: [main]
   pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
 
 permissions:
   contents: read
@@ -15,9 +20,14 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@v7
         with:
-          node-version: "22"
+          node-version: "24"
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
       # 💡 静的ファイルの存在とJS構文を確認する
       - name: Check site files
         run: |
@@ -26,8 +36,10 @@ jobs:
           test -f style.css
           test -f og-image.png
           test -f README.md
-          test -f README.ja.md
+          test -f README.en.md
           test -f robots.txt
           test -f sitemap.xml
           for f in *.js; do node --check "$f"; done
           python3 -m unittest discover -s test
+      - name: Check relative links
+        run: python3 scripts/check_links.py

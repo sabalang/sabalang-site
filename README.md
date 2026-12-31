@@ -38,3 +38,9 @@ python3 -m unittest discover -s test
 言語本体の不具合・要望は
 [本体リポジトリ](https://github.com/sabalang/sabalang/issues) へ
 お願いします。
+
+## 📚 ドキュメント
+
+- [コントリビューション](CONTRIBUTING.md) / [セキュリティ](SECURITY.md)
+- [更新履歴](CHANGELOG.md)
+- [リリース準備の下書き](docs/release-draft.md)
