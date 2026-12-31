@@ -8,6 +8,7 @@ record what changed on the site for each core version.
 ## [Unreleased]
 
 ### Changed
+- 📌 READMEを日本語正本に統一した（日本語を `README.md`、英語を `README.en.md` とし、相互リンクと参照を更新）。
 
 - Follow core v0.37.1 in the version display and install command.
 - Switch the install command to the PyPI form now that 0.37.1 is published.
