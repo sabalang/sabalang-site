@@ -8,6 +8,10 @@ Keep a Changelog and Semantic Versioning.
 
 ## [Unreleased]
 
+## [0.38.0] - 2026-12-31
+
+- Updated the displayed version to SabaLang v0.38.0.
+
 - Added explanatory illustrations and flow diagrams to the docs, CONTRIBUTING, SECURITY, and related pages.
 - Japanese-canonical documentation (README, CONTRIBUTING, SECURITY,
   CHANGELOG, release draft), with English versions in `.en.md` files.
