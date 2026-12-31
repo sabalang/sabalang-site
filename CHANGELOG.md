@@ -7,6 +7,8 @@ record what changed on the site for each core version.
 
 ## [Unreleased]
 
+- 本体リポジトリのドキュメント日本語正本化に合わせ、参照リンクを新ファイル名（日本語正本・英語版 `.en.md`）へ更新した
+
 ### Changed
 - 📌 READMEを日本語正本に統一した（日本語を `README.md`、英語を `README.en.md` とし、相互リンクと参照を更新）。
 
