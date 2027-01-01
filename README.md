@@ -14,7 +14,7 @@ Discordbot専用の初心者向け言語 [SabaLang](https://github.com/sabalang/
 | --- | --- |
 | 公開URL | https://sabalang.vercel.app |
 | プレイグラウンド | https://sabalang.vercel.app/playground（`playground.html` / `playground.js`） |
-| 追随中の本体版 | [`v0.39.2`](https://github.com/sabalang/sabalang/releases/tag/v0.39.2)（2027-01-01 公開） |
+| 追随中の本体版 | [`v0.39.4`](https://github.com/sabalang/sabalang/releases/tag/v0.39.4)（2027-01-01 公開） |
 | サイト版（直近タグ） | `0.38.1`（サイト専用。ドキュメント同期のみのため新規サイト版タグは未作成） |
 | 追随中の拡張版 | [`vscode-sabalang v0.3.4`](https://github.com/sabalang/vscode-sabalang/releases/tag/v0.3.4) |
 | 公開基盤 | Vercel プロジェクト `sabalang`（Root Directory: リポジトリ直下） |
@@ -23,9 +23,9 @@ Discordbot専用の初心者向け言語 [SabaLang](https://github.com/sabalang/
 | 正本方針 | 言語仕様・手順の正本は [`sabalang/sabalang`](https://github.com/sabalang/sabalang)。本サイトは入口と要約に徹する |
 | ライセンス | [MIT License](LICENSE) |
 
-## 本体 v0.39.2 の配布形態（サイト掲載範囲）
+## 本体 v0.39.4 の配布形態（サイト掲載範囲）
 
-サイト上では公開済みの `v0.39.2` リリースと `vscode-sabalang v0.3.4` のみ案内しています。
+サイト上では公開済みの `v0.39.4` リリースと `vscode-sabalang v0.3.4` のみ案内しています。
 
 | 配布形態 | 対象環境 | Python | 備考 |
 | --- | --- | --- | --- |
@@ -51,7 +51,7 @@ Discordbot専用の初心者向け言語 [SabaLang](https://github.com/sabalang/
 
 | パス | 役割 |
 | --- | --- |
-| `index.html` | 公式サイト本体（コードプレビュー・v0.39.2 1行インストーラー/配布表・構文/CLI表・安全機構・サンプル・7言語表・更新履歴・FAQ） |
+| `index.html` | 公式サイト本体（コードプレビュー・v0.39.4 1行インストーラー/配布表・構文/CLI表・安全機構・サンプル・7言語表・更新履歴・FAQ） |
 | `playground.html` | ブラウザ内完結プレイグラウンド（2ペイン構成・対応比較表） |
 | `style.css` | 深海 / 浅瀬テーマ共通スタイル・レスポンシブ設計 |
 | `main.js` | テーマ切替・コピー・タブ切替・CLIフィルタ・scrollspy・控えめな泡と出現演出 |

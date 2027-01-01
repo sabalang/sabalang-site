@@ -14,7 +14,7 @@ The official site and browser playground for [SabaLang](https://github.com/sabal
 | --- | --- |
 | Live URL | https://sabalang.vercel.app |
 | Playground | https://sabalang.vercel.app/playground (`playground.html` / `playground.js`) |
-| Core release tracked | [`v0.39.2`](https://github.com/sabalang/sabalang/releases/tag/v0.39.2) (2027-01-01) |
+| Core release tracked | [`v0.39.4`](https://github.com/sabalang/sabalang/releases/tag/v0.39.4) (2027-01-01) |
 | Latest site tag | `0.38.1` (site-only; no new site tag for docs/version sync) |
 | VS Code extension tracked | [`vscode-sabalang v0.3.4`](https://github.com/sabalang/vscode-sabalang/releases/tag/v0.3.4) |
 | Hosting | Vercel project `sabalang` (root directory) |
@@ -23,9 +23,9 @@ The official site and browser playground for [SabaLang](https://github.com/sabal
 | Source of truth | Language docs live in [`sabalang/sabalang`](https://github.com/sabalang/sabalang); this site summarizes and links back |
 | License | [MIT License](LICENSE) |
 
-## Published v0.39.2 Distribution Summary
+## Published v0.39.4 Distribution Summary
 
-Only published releases (`sabalang v0.39.2` and `vscode-sabalang v0.3.4`) are listed on the site.
+Only published releases (`sabalang v0.39.4` and `vscode-sabalang v0.3.4`) are listed on the site.
 
 | Channel | Targets | Python | Notes |
 | --- | --- | --- | --- |
@@ -42,7 +42,7 @@ Only published releases (`sabalang v0.39.2` and `vscode-sabalang v0.3.4`) are li
 
 | Path | Purpose |
 | --- | --- |
-| `index.html` | Official landing page (interactive code preview, v0.39.2 one-line installer/downloads, syntax/CLI filter, safety, examples, runtimes, changelog, FAQ) |
+| `index.html` | Official landing page (interactive code preview, v0.39.4 one-line installer/downloads, syntax/CLI filter, safety, examples, runtimes, changelog, FAQ) |
 | `playground.html` | Browser-only playground (2-pane workspace and capability table) |
 | `style.css` | Shared dark/light ocean-tech design system and responsive layout |
 | `main.js` | Theme toggle, copy buttons, tabs, CLI filter, scrollspy, subtle motion |
