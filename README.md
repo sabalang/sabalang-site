@@ -14,25 +14,27 @@ Discordbot専用の初心者向け言語 [SabaLang](https://github.com/sabalang/
 | --- | --- |
 | 公開URL | https://sabalang.vercel.app |
 | プレイグラウンド | https://sabalang.vercel.app/playground（`playground.html` / `playground.js`） |
-| 追随中の本体版 | [`v0.38.0`](https://github.com/sabalang/sabalang/releases/tag/v0.38.0)（2026-12-31 公開） |
-| サイト変更履歴の次版 | `0.38.1`（サイト専用。本体の公開版は引き続き `v0.38.0`） |
-| 追随中の拡張版 | [`vscode-sabalang v0.3.2`](https://github.com/sabalang/vscode-sabalang/releases/tag/v0.3.2) |
+| 追随中の本体版 | [`v0.39.2`](https://github.com/sabalang/sabalang/releases/tag/v0.39.2)（2027-01-01 公開） |
+| サイト版（直近タグ） | `0.38.1`（サイト専用。ドキュメント同期のみのため新規サイト版タグは未作成） |
+| 追随中の拡張版 | [`vscode-sabalang v0.3.4`](https://github.com/sabalang/vscode-sabalang/releases/tag/v0.3.4) |
 | 公開基盤 | Vercel プロジェクト `sabalang`（Root Directory: リポジトリ直下） |
 | テーマ | 初回はOS設定（`prefers-color-scheme`）に合わせ、保存済みの選択があれば「深海」/「浅瀬」を優先 |
 | 構成 | 静的 HTML / CSS / JS（ビルド不要・外部スクリプトなし） |
 | 正本方針 | 言語仕様・手順の正本は [`sabalang/sabalang`](https://github.com/sabalang/sabalang)。本サイトは入口と要約に徹する |
 | ライセンス | [MIT License](LICENSE) |
 
-## 本体 v0.38.0 の配布形態（サイト掲載範囲）
+## 本体 v0.39.2 の配布形態（サイト掲載範囲）
 
-サイト上では公開済みの `v0.38.0` リリースと `vscode-sabalang v0.3.2` のみ案内しています。
+サイト上では公開済みの `v0.39.2` リリースと `vscode-sabalang v0.3.4` のみ案内しています。
 
 | 配布形態 | 対象環境 | Python | 備考 |
 | --- | --- | --- | --- |
+| 1行インストーラー | Linux (amd64 / arm64)・macOS (arm64)・Windows (amd64) | 不要 | `install.sh` / `install.ps1`（`SHA256SUMS` 検証・PATH 設定・`saba self-update` 対応） |
 | Go 単体バイナリ | Linux (amd64 / arm64)・macOS (arm64)・Windows (amd64) | 不要 | `saba-<os>-<arch>`、`SHA256SUMS` で検証可 |
 | Rust 単体バイナリ | Linux (amd64 / arm64)・macOS (arm64)・Windows (amd64) | 不要 | `saba-rust-<os>-<arch>`、メディア強化・Win SQLite書込・DAVE/映像コア※ |
 | PyPI（参照実装） | Python 3.11+ | 必要 | `pipx install "sabalang[discord]"`（wheel / sdist 配布あり） |
-| VS Code 拡張 | VS Code（`i-mabu.sabalang`） | — | Marketplace または GitHub Release の `sabalang-vscode-0.3.2.vsix` |
+| Homebrew / Scoop 定義 | リリース添付テンプレート | — | `saba.rb` / `saba-rust.rb` / `saba.json` / `saba-rust.json`（外部 tap/bucket は未公開） |
+| VS Code 拡張 | VS Code（`i-mabu.sabalang`） | — | Marketplace または GitHub Release の `sabalang-vscode-0.3.4.vsix` |
 
 > ※ Rust 単体版の DAVE・映像操作（`start_video` / `stop_video`）はモック検証済みで、実 Discord 確認は未実施です。
 
@@ -49,7 +51,7 @@ Discordbot専用の初心者向け言語 [SabaLang](https://github.com/sabalang/
 
 | パス | 役割 |
 | --- | --- |
-| `index.html` | 公式サイト本体（コードプレビュー・v0.38.0 配布表・構文/CLI表・安全機構・サンプル・7言語表・更新履歴・FAQ） |
+| `index.html` | 公式サイト本体（コードプレビュー・v0.39.2 1行インストーラー/配布表・構文/CLI表・安全機構・サンプル・7言語表・更新履歴・FAQ） |
 | `playground.html` | ブラウザ内完結プレイグラウンド（2ペイン構成・対応比較表） |
 | `style.css` | 深海 / 浅瀬テーマ共通スタイル・レスポンシブ設計 |
 | `main.js` | テーマ切替・コピー・タブ切替・CLIフィルタ・scrollspy・控えめな泡と出現演出 |

@@ -8,7 +8,7 @@
 <link rel="canonical" href="https://sabalang.vercel.app/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="SabaLang 公式サイト | Discordbot専用言語">
-<meta property="og:description" content="安全機構の上で動く初心者向けDiscordbot専用言語。英語構文・日本語エラー、v0.38.0単体バイナリ・PyPI配布、ブラウザプレイグラウンド付き。">
+<meta property="og:description" content="安全機構の上で動く初心者向けDiscordbot専用言語。英語構文・日本語エラー、v0.39.2単体バイナリ・1行インストーラー・PyPI配布、ブラウザプレイグラウンド付き。">
 <meta property="og:url" content="https://sabalang.vercel.app/">
 <meta property="og:image" content="https://sabalang.vercel.app/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -61,7 +61,7 @@
     <a class="brand" href="#top">
       <svg class="brand-fish" aria-hidden="true"><use href="#saba"/></svg>
       <span>SabaLang</span>
-      <span class="brand-ver">v0.38.0</span>
+      <span class="brand-ver">v0.39.2</span>
     </a>
     <nav class="site-nav" aria-label="ページ内">
       <a href="#about">概要</a>
@@ -84,9 +84,9 @@
   <section class="hero">
     <div class="hero-layout">
       <div>
-        <a class="release-pill" href="https://github.com/sabalang/sabalang/releases/tag/v0.38.0">
-          <span class="release-tag">v0.38.0</span>
-          <span>Go/Rust単体バイナリ4環境・PyPI配布中 →</span>
+        <a class="release-pill" href="https://github.com/sabalang/sabalang/releases/tag/v0.39.2">
+          <span class="release-tag">v0.39.2</span>
+          <span>1行インストーラー・Go/Rust単体バイナリ4環境・PyPI配布中 →</span>
         </a>
         <h1>安全機構の上で、<br><span class="grad">Discordbotを書く。</span></h1>
         <p class="hero-lead">
@@ -235,10 +235,10 @@
   <!-- 📦 導入・はじめ方 -->
   <section id="start" class="section">
     <div class="section-head">
-      <p class="section-kicker">Get Started • v0.38.0</p>
+      <p class="section-kicker">Get Started • v0.39.2</p>
       <h2>導入と最初の1体</h2>
       <p class="section-lead">
-        最新リリース <strong>v0.38.0</strong> は、Python不要の<strong>単体バイナリ（Go版・Rust版 × 4環境）</strong>と
+        最新リリース <strong>v0.39.2</strong> は、Python不要の<strong>1行インストーラー／単体バイナリ（Go版・Rust版 × 4環境）</strong>と
         <strong>PyPI（<code>sabalang[discord]</code>）</strong>で配布しています。
       </p>
     </div>
@@ -249,6 +249,25 @@
     </div>
 
     <div class="tab-panel active" data-panel-group="install" data-panel="binary">
+      <div class="card" style="margin-bottom:18px">
+        <h3>1行インストーラー（おすすめ・自動 SHA256 検証・PATH 設定）</h3>
+        <p>既定は Go 版です。<code>--runtime rust</code>（Windows は <code>$env:SABA_RUNTIME = "rust"</code>）で Rust 版を導入できます。更新は <code>saba self-update --check</code> / <code>saba self-update</code> で手動実行します。</p>
+        <div class="code-block">
+          <button class="copy" data-copy="code-install-one" type="button">コピー</button>
+<pre id="code-install-one"><code># macOS（Apple Silicon）/ Linux（amd64・arm64）— Go版（既定）
+curl -fsSL https://raw.githubusercontent.com/sabalang/sabalang/main/install.sh | sh
+# Rust版
+curl -fsSL https://raw.githubusercontent.com/sabalang/sabalang/main/install.sh | sh -s -- --runtime rust
+
+# Windows（PowerShell、amd64）— Go版（既定）
+irm https://raw.githubusercontent.com/sabalang/sabalang/main/install.ps1 | iex
+# Rust版
+$env:SABA_RUNTIME = "rust"; irm https://raw.githubusercontent.com/sabalang/sabalang/main/install.ps1 | iex
+
+# 更新確認（ファイルは変更しない）
+saba self-update --check</code></pre>
+        </div>
+      </div>
       <div class="table-wrap">
         <table>
           <thead>
@@ -263,30 +282,30 @@
           <tbody>
             <tr>
               <td class="td-strong">Linux (x86_64)</td>
-              <td><a class="dl-link" href="https://github.com/sabalang/sabalang/releases/download/v0.38.0/saba-linux-amd64"><code>saba-linux-amd64</code></a></td>
+              <td><a class="dl-link" href="https://github.com/sabalang/sabalang/releases/download/v0.39.2/saba-linux-amd64"><code>saba-linux-amd64</code></a></td>
               <td>20.5 MB</td>
-              <td><a class="dl-link" href="https://github.com/sabalang/sabalang/releases/download/v0.38.0/saba-rust-linux-amd64"><code>saba-rust-linux-amd64</code></a></td>
+              <td><a class="dl-link" href="https://github.com/sabalang/sabalang/releases/download/v0.39.2/saba-rust-linux-amd64"><code>saba-rust-linux-amd64</code></a></td>
               <td>20.5 MB</td>
             </tr>
             <tr>
               <td class="td-strong">Linux (arm64)</td>
-              <td><a class="dl-link" href="https://github.com/sabalang/sabalang/releases/download/v0.38.0/saba-linux-arm64"><code>saba-linux-arm64</code></a></td>
-              <td>19.7 MB</td>
-              <td><a class="dl-link" href="https://github.com/sabalang/sabalang/releases/download/v0.38.0/saba-rust-linux-arm64"><code>saba-rust-linux-arm64</code></a></td>
-              <td>18.4 MB</td>
+              <td><a class="dl-link" href="https://github.com/sabalang/sabalang/releases/download/v0.39.2/saba-linux-arm64"><code>saba-linux-arm64</code></a></td>
+              <td>19.8 MB</td>
+              <td><a class="dl-link" href="https://github.com/sabalang/sabalang/releases/download/v0.39.2/saba-rust-linux-arm64"><code>saba-rust-linux-arm64</code></a></td>
+              <td>18.5 MB</td>
             </tr>
             <tr>
               <td class="td-strong">macOS (Apple Silicon)</td>
-              <td><a class="dl-link" href="https://github.com/sabalang/sabalang/releases/download/v0.38.0/saba-darwin-arm64"><code>saba-darwin-arm64</code></a></td>
-              <td>20.1 MB</td>
-              <td><a class="dl-link" href="https://github.com/sabalang/sabalang/releases/download/v0.38.0/saba-rust-darwin-arm64"><code>saba-rust-darwin-arm64</code></a></td>
+              <td><a class="dl-link" href="https://github.com/sabalang/sabalang/releases/download/v0.39.2/saba-darwin-arm64"><code>saba-darwin-arm64</code></a></td>
+              <td>20.2 MB</td>
+              <td><a class="dl-link" href="https://github.com/sabalang/sabalang/releases/download/v0.39.2/saba-rust-darwin-arm64"><code>saba-rust-darwin-arm64</code></a></td>
               <td>18.4 MB</td>
             </tr>
             <tr>
               <td class="td-strong">Windows (x86_64)</td>
-              <td><a class="dl-link" href="https://github.com/sabalang/sabalang/releases/download/v0.38.0/saba-windows-amd64.exe"><code>saba-windows-amd64.exe</code></a></td>
-              <td>20.8 MB</td>
-              <td><a class="dl-link" href="https://github.com/sabalang/sabalang/releases/download/v0.38.0/saba-rust-windows-amd64.exe"><code>saba-rust-windows-amd64.exe</code></a></td>
+              <td><a class="dl-link" href="https://github.com/sabalang/sabalang/releases/download/v0.39.2/saba-windows-amd64.exe"><code>saba-windows-amd64.exe</code></a></td>
+              <td>20.9 MB</td>
+              <td><a class="dl-link" href="https://github.com/sabalang/sabalang/releases/download/v0.39.2/saba-rust-windows-amd64.exe"><code>saba-rust-windows-amd64.exe</code></a></td>
               <td>24.5 MB</td>
             </tr>
           </tbody>
@@ -295,7 +314,8 @@
       <div class="callout">
         <div>
           <strong>配布方式の選び方と検証：</strong>
-          チェックサムは <a href="https://github.com/sabalang/sabalang/releases/download/v0.38.0/SHA256SUMS"><code>SHA256SUMS</code></a>（<a href="https://github.com/sabalang/sabalang/releases/tag/v0.38.0">v0.38.0 リリースページ</a>）で照合できます。
+          チェックサムは <a href="https://github.com/sabalang/sabalang/releases/download/v0.39.2/SHA256SUMS"><code>SHA256SUMS</code></a>（<a href="https://github.com/sabalang/sabalang/releases/tag/v0.39.2">v0.39.2 リリースページ</a>）で照合できます。
+          Homebrew / Scoop 定義テンプレート（<code>saba.rb</code>・<code>saba-rust.rb</code>・<code>saba.json</code>・<code>saba-rust.json</code>）も同リリースに添付されていますが、外部 Tap / Bucket は未公開です。
           SQLite storeの書き込みが必要な場合は、Rust単体バイナリ（Linux/macOSは<code>libsqlite3</code>、Windowsは<code>winsqlite3.dll</code>）またはPython版を選んでください。
         </div>
       </div>
@@ -324,8 +344,8 @@ saba --version</code></pre>
         <p class="note">
           <code>pip</code> が使えない場合は <code>python -m pip</code>（Windowsは <code>py -m pip</code>）。
           <code>externally-managed-environment</code> が表示されたら <code>pipx</code> / <code>uv tool</code> / 仮想環境を使ってください。
-          whl（<code>sabalang-0.38.0-py3-none-any.whl</code>）と sdist は
-          <a href="https://github.com/sabalang/sabalang/releases/tag/v0.38.0">GitHub Release</a> からも取得できます。
+          whl（<code>sabalang-0.39.2-py3-none-any.whl</code>）と sdist は
+          <a href="https://github.com/sabalang/sabalang/releases/tag/v0.39.2">GitHub Release</a> からも取得できます。
         </p>
       </div>
     </div>
@@ -545,14 +565,14 @@ saba run bot.saba</code></pre>
 
     <div class="grid-2" id="editor" style="margin-top:18px;scroll-margin-top:86px">
       <article class="card">
-        <h3>VS Code拡張 <span class="badge badge-teal">v0.3.2</span></h3>
+        <h3>VS Code拡張 <span class="badge badge-teal">v0.3.4</span></h3>
         <p>
           シンタックスハイライト、スニペット、補完、ホバー、診断、フォーマッタ、ドキュメントシンボルに対応。
           補完・診断・整形は本体の <code>saba lsp</code> をローカル起動し、外部送信・秘密値の読み取りは行いません。
         </p>
         <p>
           VS Code拡張機能ビューで「<strong>SabaLang</strong>」（<code>i-mabu.sabalang</code>）を検索するか、
-          <a href="https://github.com/sabalang/vscode-sabalang/releases/tag/v0.3.2">GitHub Release の VSIX</a> から導入できます。
+          <a href="https://github.com/sabalang/vscode-sabalang/releases/tag/v0.3.4">GitHub Release の VSIX</a> から導入できます。
         </p>
         <p class="note">言語サーバーの起動設定は <code>machine</code> スコープ限定で、未信頼ワークスペースでは起動しません。</p>
       </article>
@@ -561,7 +581,7 @@ saba run bot.saba</code></pre>
         <div class="code-block">
           <button class="copy" data-copy="code-editor" type="button">コピー</button>
 <pre id="code-editor"><code># リリース済みVSIXの導入
-code --install-extension sabalang-vscode-0.3.2.vsix
+code --install-extension sabalang-vscode-0.3.4.vsix
 
 # サンプルをローカルで確認
 saba check examples/ping.saba
@@ -616,7 +636,37 @@ saba test examples</code></pre>
     <div class="release-list">
       <article class="release-item latest">
         <div class="release-meta">
-          <span class="release-ver">v0.38.0 <span class="badge badge-teal">最新</span></span>
+          <span class="release-ver">v0.39.2 <span class="badge badge-teal">最新</span></span>
+          <span class="release-date">2027-01-01</span>
+          <a href="https://github.com/sabalang/sabalang/releases/tag/v0.39.2" style="font-size:.82rem">リリースノート →</a>
+        </div>
+        <div class="release-content">
+          <h3><code>SqliteStore</code> の遅延 import 化による起動高速化・省メモリ化</h3>
+          <ul>
+            <li><code>src/sabalang/store.py</code> の <code>asyncio</code> / <code>ThreadPoolExecutor</code> を遅延 import 化（<code>FakeDiscord</code> 起動 126.4 ms → 108.1 ms / -14.5%、アイドル RSS 26.1 MB → 23.3 MB / -10.7%、<code>sys.modules</code> 200 → 159）</li>
+            <li>全実行系・package metadata・再コンパイルテンプレートを <code>0.39.2</code> へ同期</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="release-item">
+        <div class="release-meta">
+          <span class="release-ver">v0.39.1</span>
+          <span class="release-date">2027-01-01</span>
+          <a href="https://github.com/sabalang/sabalang/releases/tag/v0.39.1" style="font-size:.82rem">リリースノート →</a>
+        </div>
+        <div class="release-content">
+          <h3>1行インストーラー・<code>saba self-update</code>・3 OS CI 検証の整備</h3>
+          <ul>
+            <li>macOS <code>/bin/sh</code> 互換性修正、Windows UTF-8 出力修正、<code>release.yml</code> の CHANGELOG 節検査強化</li>
+            <li><code>v0.39.0</code> 導入の1行インストーラー・<code>saba self-update</code>・Homebrew/Scoop 定義テンプレートを 3 OS（Linux / macOS / Windows）の CI で検証</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="release-item">
+        <div class="release-meta">
+          <span class="release-ver">v0.38.0</span>
           <span class="release-date">2026-12-31</span>
           <a href="https://github.com/sabalang/sabalang/releases/tag/v0.38.0" style="font-size:.82rem">リリースノート →</a>
         </div>
@@ -744,7 +794,7 @@ saba test examples</code></pre>
       <article class="card link-card">
         <h3>リリース・運用</h3>
         <ul>
-          <li><a href="https://github.com/sabalang/sabalang/releases">GitHub リリース（v0.38.0）<span class="arrow">→</span></a></li>
+          <li><a href="https://github.com/sabalang/sabalang/releases">GitHub リリース（v0.39.2）<span class="arrow">→</span></a></li>
           <li><a href="https://github.com/sabalang/sabalang/blob/main/CHANGELOG.md">更新履歴（CHANGELOG）<span class="arrow">→</span></a></li>
           <li><a href="https://github.com/sabalang/sabalang/blob/main/SECURITY.md">セキュリティポリシー<span class="arrow">→</span></a></li>
           <li><a href="https://github.com/sabalang/sabalang/blob/main/CONTRIBUTING.md">貢献の手引き<span class="arrow">→</span></a></li>
@@ -758,7 +808,7 @@ saba test examples</code></pre>
   <div class="footer-inner">
     <div class="footer-brand">
       <svg class="foot-fish" aria-hidden="true"><use href="#saba"/></svg>
-      <span>SabaLang v0.38.0</span>
+      <span>SabaLang v0.39.2</span>
     </div>
     <div class="footer-links">
       <a href="playground.html">プレイグラウンド</a>
