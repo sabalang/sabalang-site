@@ -15,9 +15,10 @@ Discordbot専用の初心者向け言語 [SabaLang](https://github.com/sabalang/
 | 公開URL | https://sabalang.vercel.app |
 | プレイグラウンド | https://sabalang.vercel.app/playground（`playground.html` / `playground.js`） |
 | 追随中の本体版 | [`v0.38.0`](https://github.com/sabalang/sabalang/releases/tag/v0.38.0)（2026-12-31 公開） |
+| サイト変更履歴の次版 | `0.38.1`（サイト専用。本体の公開版は引き続き `v0.38.0`） |
 | 追随中の拡張版 | [`vscode-sabalang v0.3.2`](https://github.com/sabalang/vscode-sabalang/releases/tag/v0.3.2) |
 | 公開基盤 | Vercel プロジェクト `sabalang`（Root Directory: リポジトリ直下） |
-| テーマ | 鯖モチーフのダークテーマ「深海」既定 ／ ライトテーマ「浅瀬」切替可 |
+| テーマ | 初回はOS設定（`prefers-color-scheme`）に合わせ、保存済みの選択があれば「深海」/「浅瀬」を優先 |
 | 構成 | 静的 HTML / CSS / JS（ビルド不要・外部スクリプトなし） |
 | 正本方針 | 言語仕様・手順の正本は [`sabalang/sabalang`](https://github.com/sabalang/sabalang)。本サイトは入口と要約に徹する |
 | ライセンス | [MIT License](LICENSE) |

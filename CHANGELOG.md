@@ -2,13 +2,14 @@
 
 [日本語](CHANGELOG.md) | [English](CHANGELOG.en.md)
 
-SabaLang公式サイトの主な変更を記録します。形式は Keep a Changelog、版は本体 SabaLang のリリース版に追随します。日本語版が正本です。
+SabaLang公式サイトの主な変更を記録します。形式は Keep a Changelog です。サイト版は本体 SabaLang の公開版とは独立して管理し、本体版の表示・配布情報は公開済みの本体リリースに合わせます。日本語版が正本です。
 
 ## バージョン一覧
 
 | 版 | 日付 | 主なハイライト |
 | --- | --- | --- |
 | `[Unreleased]` | — | 公式サイト・プレイグラウンド・README等の全面再設計 |
+| [`0.38.1`](#0381---2027-01-01) | 2027-01-01 | サイトのみ: 初回配色をOS設定に連動（本体公開版はv0.38.0のまま） |
 | [`0.38.0`](#0380---2026-12-31) | 2026-12-31 | 本体 v0.38.0 追随・日本語正本化・CI刷新・画像追加 |
 | [`0.37.0`](#0370---2026-12-29) | 2026-12-29 | 本体リポジトリから分離・初回公開構成 |
 
@@ -26,6 +27,13 @@ SabaLang公式サイトの主な変更を記録します。形式は Keep a Chan
   - `Getting Started (English)` のリンク先を `GETTING_STARTED.en.md` へ修正
 - プレイグラウンド（`playground.html` / `playground.js`）を IDE 風2ペイン構成・対応比較表へ再設計（行数/文字数表示、状態バッジ、`Ctrl/Cmd+Enter` 実行ショートカット追加。外部通信なし・`textContent` 出力を維持）
 - `README.md` / `README.en.md`、`CONTRIBUTING.md` / `CONTRIBUTING.en.md`、`SECURITY.md` / `SECURITY.en.md`、`docs/release-draft.md` / `docs/release-draft.en.md` を表形式で読みやすく再構成
+
+## [0.38.1] - 2027-01-01
+
+### 変更
+
+- 初回表示のテーマをOSの `prefers-color-scheme` に合わせ、保存済みの利用者選択（深海 / 浅瀬）がある場合はそちらを優先するようにした（トップページ・プレイグラウンド共通）
+- サイト専用の patch 版。本体の最新公開版は引き続き `v0.38.0` で、コード表示・本体版表記・ダウンロード情報は変更しない
 
 ## [0.38.0] - 2026-12-31
 

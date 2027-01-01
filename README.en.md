@@ -15,9 +15,10 @@ The official site and browser playground for [SabaLang](https://github.com/sabal
 | Live URL | https://sabalang.vercel.app |
 | Playground | https://sabalang.vercel.app/playground (`playground.html` / `playground.js`) |
 | Core release tracked | [`v0.38.0`](https://github.com/sabalang/sabalang/releases/tag/v0.38.0) (2026-12-31) |
+| Next site changelog version | `0.38.1` (site-only; published core remains `v0.38.0`) |
 | VS Code extension tracked | [`vscode-sabalang v0.3.2`](https://github.com/sabalang/vscode-sabalang/releases/tag/v0.3.2) |
 | Hosting | Vercel project `sabalang` (root directory) |
-| Themes | Deep-sea dark theme (default) and light "shallows" theme toggle |
+| Themes | Follow OS `prefers-color-scheme` on first visit; a saved Deep Sea / Shallows choice takes precedence |
 | Stack | Static HTML / CSS / JS (zero external scripts, zero build step) |
 | Source of truth | Language docs live in [`sabalang/sabalang`](https://github.com/sabalang/sabalang); this site summarizes and links back |
 | License | [MIT License](LICENSE) |
