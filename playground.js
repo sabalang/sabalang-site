@@ -1324,7 +1324,19 @@ command points {
   var messageEl = document.getElementById('pg-message');
   var outputEl = document.getElementById('pg-output');
   var listEl = document.getElementById('pg-commands');
+  var statusEl = document.getElementById('pg-status');
+  var statsEl = document.getElementById('pg-stats');
 
+  function setStatus(kind, label) {
+    if (!statusEl) return;
+    statusEl.className = 'pg-status-pill' + (kind ? ' ' + kind : '');
+    statusEl.textContent = label;
+  }
+  function updateStats() {
+    if (!statsEl) return;
+    var lines = codeEl.value.split('\n').length;
+    statsEl.textContent = lines + ' 行 / ' + codeEl.value.length + ' 文字';
+  }
   function show(text) {
     // 💡 入力をHTMLとして解釈させない
     outputEl.textContent = text;
@@ -1347,6 +1359,8 @@ command points {
     commandEl.value = sample.command;
     messageEl.value = sample.message;
     refreshCommandList();
+    updateStats();
+    setStatus('', '待機中');
     show('サンプル「' + sample.label + '」を読み込みました。' +
       '「検査する」か「dry-run相当を実行」を押してください。');
   }
@@ -1359,23 +1373,44 @@ command points {
   sampleEl.addEventListener('change', function () {
     loadSample(sampleEl.value);
   });
-  document.getElementById('pg-check').addEventListener('click', function () {
-    show(formatCheck(checkSource(codeEl.value)));
+  function runCheckAction() {
+    var result = checkSource(codeEl.value);
+    show(formatCheck(result));
+    if (!result.ok) setStatus('err', result.tokenLike ? '遮断' : 'エラー ' + result.errors.length + '件');
+    else if (result.unsupported.length) setStatus('warn', '未対応あり');
+    else setStatus('ok', 'OK');
     refreshCommandList();
-  });
-  document.getElementById('pg-run').addEventListener('click', function () {
-    show(formatDryRun(dryRun(codeEl.value, {
+  }
+  function runDryAction() {
+    var result = dryRun(codeEl.value, {
       command: commandEl.value.trim(),
       message: messageEl.value
-    })));
+    });
+    show(formatDryRun(result));
+    if (!result.ok) setStatus('err', result.tokenLike ? '遮断' : 'エラー ' + result.errors.length + '件');
+    else if (result.unsupported.length) setStatus('warn', '未対応あり');
+    else setStatus('ok', 'dry-run完了');
     refreshCommandList();
+  }
+  document.getElementById('pg-check').addEventListener('click', function () {
+    runCheckAction();
   });
-  // 💡 Tabキーで字下げできるようにする
+  document.getElementById('pg-run').addEventListener('click', function () {
+    runDryAction();
+  });
+  codeEl.addEventListener('input', updateStats);
+  // 💡 Tabキーで字下げ、Ctrl/Cmd+Enterでdry-run相当を実行する
   codeEl.addEventListener('keydown', function (event) {
+    if ((event.ctrlKey || event.metaKey) && event.key === 'Enter') {
+      event.preventDefault();
+      runDryAction();
+      return;
+    }
     if (event.key !== 'Tab') return;
     event.preventDefault();
     var start = codeEl.selectionStart;
     codeEl.setRangeText('  ', start, codeEl.selectionEnd, 'end');
+    updateStats();
   });
   loadSample('ping');
 })(typeof window !== 'undefined' ? window : globalThis);

@@ -1,20 +1,32 @@
-# 📝 Changelog
+# Changelog
 
 [日本語](CHANGELOG.md) | [English](CHANGELOG.en.md)
 
-The Japanese [CHANGELOG.md](CHANGELOG.md) is canonical for the
-SabaLang site; this file is a summary. The format follows
-Keep a Changelog and Semantic Versioning.
+The Japanese [CHANGELOG.md](CHANGELOG.md) is canonical for the SabaLang site; this file is a summary. Format follows Keep a Changelog.
+
+## Version Summary
+
+| Version | Date | Highlights |
+| --- | --- | --- |
+| `[Unreleased]` | — | Full site, playground, and table-based documentation redesign |
+| [`0.38.0`](#0380---2026-12-31) | 2026-12-31 | Tracked core v0.38.0, Japanese-canonical docs, CI refresh, visual assets |
+| [`0.37.0`](#0370---2026-12-29) | 2026-12-29 | Initial standalone repository split from core |
 
 ## [Unreleased]
 
+### Changed
+
+- Redesigned `index.html`, `style.css`, and `main.js` with a 2-column hero, tabbed `.saba` code preview, published `v0.38.0` Go/Rust standalone binary download table + PyPI tab, integrated workflow/docs illustrations, CLI category filter, scrollspy, FAQ accordions, and updated `v0.38.0` / `v0.37.1` changelog entries.
+- Updated VS Code extension references to published release `v0.3.2` (`i-mabu.sabalang` / `sabalang-vscode-0.3.2.vsix`) and fixed the `Getting Started (English)` link to `GETTING_STARTED.en.md`.
+- Redesigned `playground.html` and `playground.js` into a 2-pane IDE-style workspace with a capability table, line/character count, status pill, and `Ctrl/Cmd+Enter` shortcut while keeping zero network calls and `textContent`-only output.
+- Restructured `README`, `CONTRIBUTING`, `SECURITY`, `CHANGELOG`, and `docs/release-draft` (JP/EN) around scannable tables.
+
 ## [0.38.0] - 2026-12-31
 
-- Updated the displayed version to SabaLang v0.38.0.
+- Tracked SabaLang `v0.38.0` and switched install copy to PyPI (`pipx install "sabalang[discord]"`).
+- Added banner, explanatory illustrations, flow diagram, `robots.txt`, `sitemap.xml`, relative-link checking, and Japanese-canonical docs.
+- Updated CI to Node.js 24 and Python 3.13 with concurrency cancellation and Dependabot grouping.
 
-- Added explanatory illustrations and flow diagrams to the docs, CONTRIBUTING, SECURITY, and related pages.
-- Japanese-canonical documentation (README, CONTRIBUTING, SECURITY,
-  CHANGELOG, release draft), with English versions in `.en.md` files.
-- CI/workflow updates (Node.js 24, Python 3.13 where applicable),
-  relative-link checking, and release-preparation notes.
-- See the Japanese changelog for the full list.
+## [0.37.0] - 2026-12-29
+
+- Initial standalone repository split from core `sabalang/sabalang` and synced with `v0.37.0`.
