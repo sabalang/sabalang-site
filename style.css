@@ -507,11 +507,12 @@ details.acc[open]{border-color:var(--border-strong)}
 details.acc summary{
   list-style:none;cursor:pointer;padding:15px 18px;
   font-weight:700;font-size:.95rem;color:var(--text);
-  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  display:flex;align-items:center;justify-content:flex-start;gap:12px;
 }
+details.acc summary > *{min-width:0}
 details.acc summary::-webkit-details-marker{display:none}
 details.acc summary::after{
-  content:"+";font-size:1.25rem;line-height:1;color:var(--accent);font-weight:500;flex-shrink:0;
+  content:"+";font-size:1.25rem;line-height:1;color:var(--accent);font-weight:500;flex-shrink:0;margin-left:auto;
   transition:transform .2s ease;
 }
 details.acc[open] summary::after{content:"−"}
