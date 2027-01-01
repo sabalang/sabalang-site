@@ -10,9 +10,9 @@ SabaLang公式サイトの次回リリース準備の下書きです。日本語
 | --- | --- | --- |
 | 言語本体（`sabalang/sabalang`） | `v0.38.0` | [Release v0.38.0](https://github.com/sabalang/sabalang/releases/tag/v0.38.0) |
 | VS Code 拡張（`sabalang/vscode-sabalang`） | `v0.3.2` | [Release v0.3.2](https://github.com/sabalang/vscode-sabalang/releases/tag/v0.3.2) |
-| 公式サイト（`sabalang/sabalang-site`） | サイト単独の版番号なし | 変更正本: [CHANGELOG.md](../CHANGELOG.md) `[Unreleased]` |
+| 公式サイト（`sabalang/sabalang-site`） | `0.38.1`（サイト専用 patch） | 変更正本: [CHANGELOG.md](../CHANGELOG.md) `0.38.1` |
 
-> 注意: `main` へのマージで Vercel 本番デプロイが走ります。表示版・ダウンロードファイル名・VSIX ファイル名が公開済み版と一致していることを確認してからマージしてください。未マージの機能（別 PR 進行中の1行インストーラー等）は公開後に反映します。
+> 注意: サイト版 `0.38.1` は本体リリースではありません。本体の最新公開版は引き続き `v0.38.0` です。`main` へのマージで Vercel 本番デプロイが走るため、本体の表示版・ダウンロードファイル名・VSIX ファイル名は公開済み版のまま保ってください。未マージの本体機能は公開後に反映します。
 
 ## 公開前チェック
 

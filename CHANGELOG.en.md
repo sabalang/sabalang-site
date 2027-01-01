@@ -2,13 +2,14 @@
 
 [日本語](CHANGELOG.md) | [English](CHANGELOG.en.md)
 
-The Japanese [CHANGELOG.md](CHANGELOG.md) is canonical for the SabaLang site; this file is a summary. Format follows Keep a Changelog.
+The Japanese [CHANGELOG.md](CHANGELOG.md) is canonical for the SabaLang site; this file is a summary. Format follows Keep a Changelog. Site versions are independent of SabaLang core releases; core version labels and distribution information continue to refer only to published core releases.
 
 ## Version Summary
 
 | Version | Date | Highlights |
 | --- | --- | --- |
 | `[Unreleased]` | — | Full site, playground, and table-based documentation redesign |
+| [`0.38.1`](#0381---2027-01-01) | 2027-01-01 | Site only: follow OS color preference on first visit (core remains published v0.38.0) |
 | [`0.38.0`](#0380---2026-12-31) | 2026-12-31 | Tracked core v0.38.0, Japanese-canonical docs, CI refresh, visual assets |
 | [`0.37.0`](#0370---2026-12-29) | 2026-12-29 | Initial standalone repository split from core |
 
@@ -20,6 +21,13 @@ The Japanese [CHANGELOG.md](CHANGELOG.md) is canonical for the SabaLang site; th
 - Updated VS Code extension references to published release `v0.3.2` (`i-mabu.sabalang` / `sabalang-vscode-0.3.2.vsix`) and fixed the `Getting Started (English)` link to `GETTING_STARTED.en.md`.
 - Redesigned `playground.html` and `playground.js` into a 2-pane IDE-style workspace with a capability table, line/character count, status pill, and `Ctrl/Cmd+Enter` shortcut while keeping zero network calls and `textContent`-only output.
 - Restructured `README`, `CONTRIBUTING`, `SECURITY`, `CHANGELOG`, and `docs/release-draft` (JP/EN) around scannable tables.
+
+## [0.38.1] - 2027-01-01
+
+### Changed
+
+- Match the initial theme to the OS `prefers-color-scheme`, while preserving a saved user choice (Deep Sea / Shallows) on both the landing page and playground.
+- Site-only patch version. The latest published core remains `v0.38.0`; core labels and download information are unchanged.
 
 ## [0.38.0] - 2026-12-31
 
