@@ -14,25 +14,27 @@ The official site and browser playground for [SabaLang](https://github.com/sabal
 | --- | --- |
 | Live URL | https://sabalang.vercel.app |
 | Playground | https://sabalang.vercel.app/playground (`playground.html` / `playground.js`) |
-| Core release tracked | [`v0.38.0`](https://github.com/sabalang/sabalang/releases/tag/v0.38.0) (2026-12-31) |
-| Next site changelog version | `0.38.1` (site-only; published core remains `v0.38.0`) |
-| VS Code extension tracked | [`vscode-sabalang v0.3.2`](https://github.com/sabalang/vscode-sabalang/releases/tag/v0.3.2) |
+| Core release tracked | [`v0.39.2`](https://github.com/sabalang/sabalang/releases/tag/v0.39.2) (2027-01-01) |
+| Latest site tag | `0.38.1` (site-only; no new site tag for docs/version sync) |
+| VS Code extension tracked | [`vscode-sabalang v0.3.4`](https://github.com/sabalang/vscode-sabalang/releases/tag/v0.3.4) |
 | Hosting | Vercel project `sabalang` (root directory) |
 | Themes | Follow OS `prefers-color-scheme` on first visit; a saved Deep Sea / Shallows choice takes precedence |
 | Stack | Static HTML / CSS / JS (zero external scripts, zero build step) |
 | Source of truth | Language docs live in [`sabalang/sabalang`](https://github.com/sabalang/sabalang); this site summarizes and links back |
 | License | [MIT License](LICENSE) |
 
-## Published v0.38.0 Distribution Summary
+## Published v0.39.2 Distribution Summary
 
-Only published releases (`sabalang v0.38.0` and `vscode-sabalang v0.3.2`) are listed on the site.
+Only published releases (`sabalang v0.39.2` and `vscode-sabalang v0.3.4`) are listed on the site.
 
 | Channel | Targets | Python | Notes |
 | --- | --- | --- | --- |
+| One-line installer | Linux (amd64 / arm64), macOS (arm64), Windows (amd64) | Not required | `install.sh` / `install.ps1` (`SHA256SUMS` check, PATH setup, `saba self-update`) |
 | Go standalone binary | Linux (amd64 / arm64), macOS (arm64), Windows (amd64) | Not required | `saba-<os>-<arch>` with `SHA256SUMS` |
 | Rust standalone binary | Linux (amd64 / arm64), macOS (arm64), Windows (amd64) | Not required | `saba-rust-<os>-<arch>`; media, Win SQLite write, DAVE/video core* |
 | PyPI (reference impl) | Python 3.11+ | Required | `pipx install "sabalang[discord]"` (wheel / sdist available) |
-| VS Code extension | VS Code (`i-mabu.sabalang`) | — | Marketplace or `sabalang-vscode-0.3.2.vsix` release asset |
+| Homebrew / Scoop templates | Release assets | — | `saba.rb`, `saba-rust.rb`, `saba.json`, `saba-rust.json` (external tap/bucket unpublished) |
+| VS Code extension | VS Code (`i-mabu.sabalang`) | — | Marketplace or `sabalang-vscode-0.3.4.vsix` release asset |
 
 > *The Rust standalone DAVE and video features (`start_video` / `stop_video`) are mock-tested; live Discord verification is pending.
 
@@ -40,7 +42,7 @@ Only published releases (`sabalang v0.38.0` and `vscode-sabalang v0.3.2`) are li
 
 | Path | Purpose |
 | --- | --- |
-| `index.html` | Official landing page (interactive code preview, v0.38.0 downloads, syntax/CLI filter, safety, examples, runtimes, changelog, FAQ) |
+| `index.html` | Official landing page (interactive code preview, v0.39.2 one-line installer/downloads, syntax/CLI filter, safety, examples, runtimes, changelog, FAQ) |
 | `playground.html` | Browser-only playground (2-pane workspace and capability table) |
 | `style.css` | Shared dark/light ocean-tech design system and responsive layout |
 | `main.js` | Theme toggle, copy buttons, tabs, CLI filter, scrollspy, subtle motion |

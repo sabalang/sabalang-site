@@ -17,6 +17,11 @@ SabaLang公式サイトの主な変更を記録します。形式は Keep a Chan
 
 ### 変更
 
+- 公開済みリリースに合わせて版表記・導入案内を同期（`index.html`・`playground.html`・`README(.en).md`・`docs/release-draft(.en).md`）
+  - 本体表記・ダウンロードリンク・バイナリサイズ・更新履歴を `v0.39.2`（`v0.39.1` 含む）へ更新
+  - 導入タブに1行インストーラー（`install.sh` / `install.ps1`）、`saba self-update --check`、リリース添付の Homebrew/Scoop 定義テンプレート（外部 tap/bucket 未公開）の案内を追加
+  - VS Code 拡張の案内を `v0.3.4`（Marketplace `i-mabu.sabalang` / `sabalang-vscode-0.3.4.vsix`）へ更新
+  - ドキュメント・版表記同期のみのため、新規サイト版タグの繰り上げは未実施
 - 公式サイト（`index.html` / `style.css` / `main.js`）を再設計
   - 2カラムヒーローとタブ切替コードプレビュー（`ping.saba` / `greeting.saba` / エラー例）
   - 公開済み `v0.38.0` の Go/Rust 単体バイナリ4環境ダウンロード表・`SHA256SUMS` 検証・PyPI 切替タブ
